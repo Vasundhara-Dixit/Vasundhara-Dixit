@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  featured.yml — controls the "Featured Projects" section of the profile README
+# ─────────────────────────────────────────────────────────────────────────────
+#  • Add a repository name under `featured:` → it appears on the next refresh
+#    (every 6 hours, or immediately when you push this file, or run the
+#    "Update profile" workflow manually from the Actions tab).
+#  • Remove a name, or set `enabled: false`, → it disappears.
+#  • Order here = order on your profile. Only PUBLIC repositories are shown.
+#  • The one-sentence description is generated from the repository itself
+#    (its GitHub description, else the first line of its README, else its
+#    topics/language). Nothing is invented. To word it yourself, add
+#    `description:` to an entry.
+#
+#  Two ways to write an entry:
+#      - my-repo                      # short form
+#      - name: my-other-repo          # long form
+#        enabled: true                # false hides it without deleting the line
+#        description: "Optional hand-written sentence."
+# ─────────────────────────────────────────────────────────────────────────────
+
+featured: []
+  # - your-first-repo
+  # - name: your-second-repo
+  #   enabled: true
+
+# Maximum number of projects to display (2 per row).
+max_projects: 6
+
+# Repositories to leave out of the Languages card. The profile repo itself is
+# excluded because its Python scripts would otherwise skew the chart.
+exclude_from_language_stats:
+  - Vasundhara-Dixit
